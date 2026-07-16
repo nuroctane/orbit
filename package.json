@@ -1,0 +1,9 @@
+{
+  "name": "orbit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orbit Veil real-time 3D satellite tracker",
+  "scripts": {
+    "dev": "python -m http.server 4173"
+  }
+}
